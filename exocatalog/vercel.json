@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/planets", "schedule": "0 6 * * *" }
+  ]
+}
